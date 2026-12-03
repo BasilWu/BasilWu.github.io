@@ -1,0 +1,10 @@
+.also2-page .heygo-intro h1 { color: var(--color-text); }
+.also2-page .heygo-status, .also2-page .heygo-kicker { color: var(--color-text-secondary); }
+.also2-page .heygo-hero-visual { background: #efebe3; }
+.also2-editorial { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.also2-editorial .heygo-browser:nth-child(2) { margin-top: 68px; }
+@media (max-width: 760px) {
+  .also2-editorial { grid-template-columns: 1fr; gap: 16px; }
+  .also2-editorial .heygo-browser:nth-child(2) { margin-top: 0; }
+  .also2-page .heygo-intro h1 { font-size: clamp(29px, 8vw, 40px); }
+}
