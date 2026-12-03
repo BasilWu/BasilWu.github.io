@@ -718,6 +718,14 @@ const ARTICLES = [
     category: '費用指南',
     description: '網站做好之後一年還要花多少錢？2026 年台灣網站維護費用行情一次整理：網域、主機、SSL 固定成本，維護方案月費與年費區間，以及怎麼判斷你的維護費是不是付太多。',
     readTime: 7,
+  },
+  {
+    title: '美業預約系統怎麼選？2026 台灣現成平台、LINE 預約與自建費用比較',
+    slug: 'beauty-booking-system-comparison-taiwan',
+    date: '2026-12-03',
+    category: '預約系統',
+    description: '美業預約系統怎麼選？整理 2026 年台灣夯客、米客、客立樂、神美等現成平台的公開月費，拆解 LINE 預約與自建系統的差別，附三年、五年總成本試算與選購檢查表。',
+    readTime: 8,
   }
 ];
 
