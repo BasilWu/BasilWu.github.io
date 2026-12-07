@@ -726,6 +726,14 @@ const ARTICLES = [
     category: '預約系統',
     description: '美業預約系統怎麼選？整理 2026 年台灣夯客、米客、客立樂、神美等現成平台的公開月費，拆解 LINE 預約與自建系統的差別，附三年、五年總成本試算與選購檢查表。',
     readTime: 8,
+  },
+  {
+    title: '餐廳官網要不要做？2026 菜單、訂位與 Google 商家怎麼配',
+    slug: 'restaurant-website-booking-guide-taiwan',
+    date: '2026-12-07',
+    category: '預約系統',
+    description: '餐廳官網要不要做？整理 2026 年台灣餐廳官網必備的五件事，比較 inline、EZTABLE、LINE 與官網自接訂位的費用差異，說明哪些店不需要官網，並附官網預算與選購檢查表。',
+    readTime: 7,
   }
 ];
 
