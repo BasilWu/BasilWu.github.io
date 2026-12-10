@@ -42,7 +42,7 @@ meta description 全站起價文字：**起價 NT$ 35,000**（＝全站最低服
    - booking.large「NT$ 150,000 起」→ **NT$ 200,000 起**
    - ecom / booking.small 已一致，維持。
 5. **Demo 連結**：
-   - S1 電商卡加入 Demo 連結 → https://ecommerce-template-seven-sage.vercel.app
+   - S1 電商卡加入 Demo 連結 → https://demo-shop.mosstack.studio
    - S2 預約卡已有 Demo 連結（reservation），維持。
 
 ## 尚待同步（本次不改，之後對齊）

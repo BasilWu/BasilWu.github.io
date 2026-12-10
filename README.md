@@ -27,8 +27,8 @@
 
 不用聽我說，**點 Demo 連結就能直接操作真實前台與後台**。看得到、摸得到，才知道交付的是什麼品質。
 
-- 電商 Demo：<https://ecommerce-template-seven-sage.vercel.app>
-- 預約 Demo：<https://reservation-template-virid.vercel.app>
+- 電商 Demo：<https://demo-shop.mosstack.studio>
+- 預約 Demo：<https://demo-booking.mosstack.studio>
 
 ### 4. AI 自動化導入
 
