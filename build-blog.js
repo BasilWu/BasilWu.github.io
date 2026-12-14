@@ -734,6 +734,14 @@ const ARTICLES = [
     category: '預約系統',
     description: '餐廳官網要不要做？整理 2026 年台灣餐廳官網必備的五件事，比較 inline、EZTABLE、LINE 與官網自接訂位的費用差異，說明哪些店不需要官網，並附官網預算與選購檢查表。',
     readTime: 7,
+  },
+  {
+    title: '客人爽約怎麼辦？2026 預約系統的提醒、訂金與取消規則怎麼設',
+    slug: 'reduce-no-show-booking-system-taiwan',
+    date: '2026-12-14',
+    category: '預約系統',
+    description: '客人預約了卻沒來，怎麼處理才不傷和氣？整理預約確認、前一天提醒、可折抵訂金、取消規則與候補補位五個做法，說明美容服務收訂金的法規界線，以及預約系統該有哪些功能。',
+    readTime: 8,
   }
 ];
 
