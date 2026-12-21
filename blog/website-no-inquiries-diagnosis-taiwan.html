@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <script>document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"));</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="官網有人看卻沒人詢問，別急著改版。整理流量意圖、首屏訊息、聯絡入口、表單、信任、手機版與回覆速度七個檢查步驟，附 30 天改善順序，以及什麼時候才真的需要重做官網。" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mosstack.studio/blog/website-no-inquiries-diagnosis-taiwan" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://mosstack.studio/blog/website-no-inquiries-diagnosis-taiwan#post","mainEntityOfPage":{"@type":"WebPage","@id":"https://mosstack.studio/blog/website-no-inquiries-diagnosis-taiwan"},"headline":"官網有流量卻沒人詢問？2026 中小企業七步診斷","description":"官網有人看卻沒人詢問，別急著改版。整理流量意圖、首屏訊息、聯絡入口、表單、信任、手機版與回覆速度七個檢查步驟，附 30 天改善順序，以及什麼時候才真的需要重做官網。","datePublished":"2026-12-21T08:00:00+08:00","dateModified":"2026-12-21T08:00:00+08:00","author":{"@type":"Organization","@id":"https://mosstack.studio/#business","name":"MosStack Studio"},"publisher":{"@type":"Organization","@id":"https://mosstack.studio/#business","name":"MosStack Studio","logo":{"@type":"ImageObject","url":"https://mosstack.studio/assets/favicon-32.png","width":32,"height":32}},"url":"https://mosstack.studio/blog/website-no-inquiries-diagnosis-taiwan","inLanguage":"zh-TW","articleSection":"技術","wordCount":2367,"timeRequired":"PT8M"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://mosstack.studio/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://mosstack.studio/blog"},{"@type":"ListItem","position":3,"name":"官網有流量卻沒人詢問？2026 中小企業七步診斷","item":"https://mosstack.studio/blog/website-no-inquiries-diagnosis-taiwan"}]}]}</script>
+  <title>官網有流量卻沒人詢問？2026 中小企業七步診斷 — MosStack Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#080c14" />
+  <meta property="og:title" content="官網有流量卻沒人詢問？2026 中小企業七步診斷" />
+  <meta property="og:description" content="官網有人看卻沒人詢問，別急著改版。整理流量意圖、首屏訊息、聯絡入口、表單、信任、手機版與回覆速度七個檢查步驟，附 30 天改善順序，以及什麼時候才真的需要重做官網。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://mosstack.studio/blog/website-no-inquiries-diagnosis-taiwan" />
+  <meta property="og:image" content="https://mosstack.studio/assets/og-image.jpg" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:site_name" content="MosStack Studio" />
+  <meta property="article:published_time" content="2026-12-21T08:00:00+08:00" />
+  <meta property="article:author" content="https://mosstack.studio/" />
+  <meta property="article:section" content="技術" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="官網有流量卻沒人詢問？2026 中小企業七步診斷" />
+  <meta name="twitter:description" content="官網有人看卻沒人詢問，別急著改版。整理流量意圖、首屏訊息、聯絡入口、表單、信任、手機版與回覆速度七個檢查步驟，附 30 天改善順序，以及什麼時候才真的需要重做官網。" />
+  <meta name="twitter:image" content="https://mosstack.studio/assets/og-image.jpg" />
+  <link rel="stylesheet" href="/style.css" />
+  <style>
+    /* ── BLOG ARTICLE STYLES ── */
+    .blog-breadcrumb {
+      padding: var(--space-6) 0 0;
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+    .blog-breadcrumb a { color: var(--color-text-muted); text-decoration: none; }
+    .blog-breadcrumb a:hover { color: var(--color-text); }
+    .blog-breadcrumb__sep { margin: 0 var(--space-2); }
+
+    .blog-article {
+      padding: var(--space-10) 0 var(--space-24);
+    }
+    .blog-article__layout {
+      display: grid;
+      grid-template-columns: 1fr 260px;
+      gap: var(--space-16);
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .blog-article__layout { grid-template-columns: 1fr; }
+      .blog-toc { display: none; }
+    }
+
+    .blog-article__header {
+      margin-bottom: var(--space-10);
+      padding-bottom: var(--space-8);
+      border-bottom: 1px solid var(--color-divider);
+    }
+    .blog-article__tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: var(--color-tag-bg);
+      color: var(--color-tag-text);
+      padding: 3px 8px;
+      border-radius: var(--radius-sm);
+      margin-bottom: var(--space-4);
+    }
+    .blog-article__title {
+      font-family: var(--font-display);
+      font-size: var(--text-2xl);
+      font-weight: 700;
+      color: var(--color-text);
+      letter-spacing: 0;
+      line-height: 1.15;
+      margin-bottom: var(--space-5);
+    }
+    .blog-article__meta {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-size: 13px;
+      color: var(--color-text-faint);
+      flex-wrap: wrap;
+    }
+    .blog-article__meta-dot {
+      width: 3px; height: 3px;
+      border-radius: 50%;
+      background: var(--color-text-faint);
+    }
+
+    /* ── ARTICLE BODY TYPOGRAPHY ── */
+    .blog-body { max-width: 720px; }
+    .blog-body h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-lg);
+      font-weight: 700;
+      color: var(--color-text);
+      letter-spacing: 0;
+      margin: var(--space-12) 0 var(--space-4);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--color-divider);
+    }
+    .blog-body h3 {
+      font-size: var(--text-base);
+      font-weight: 600;
+      color: var(--color-text);
+      margin: var(--space-8) 0 var(--space-3);
+    }
+    .blog-body p {
+      font-size: var(--text-base);
+      line-height: 1.75;
+      color: var(--color-text-secondary);
+      margin-bottom: var(--space-5);
+    }
+    .blog-body ul, .blog-body ol {
+      padding-left: var(--space-6);
+      margin-bottom: var(--space-5);
+    }
+    .blog-body li {
+      font-size: var(--text-base);
+      line-height: 1.7;
+      color: var(--color-text-secondary);
+      margin-bottom: var(--space-2);
+    }
+    .blog-body strong { color: var(--color-text); font-weight: 600; }
+    .blog-body blockquote {
+      border-left: 3px solid var(--color-border);
+      padding-left: var(--space-5);
+      margin: var(--space-6) 0;
+      color: var(--color-text-muted);
+      font-style: italic;
+    }
+    .blog-body hr {
+      border: none;
+      border-top: 1px solid var(--color-divider);
+      margin: var(--space-10) 0;
+    }
+    .blog-body a:not(.btn) {
+      color: var(--color-text);
+      text-decoration: underline;
+      text-decoration-color: var(--color-border);
+      text-underline-offset: 3px;
+      transition: text-decoration-color var(--transition-interactive);
+    }
+    .blog-body a:not(.btn):hover { text-decoration-color: var(--color-text); }
+    .blog-body a.btn { text-decoration: none; }
+
+    /* Tables */
+    .blog-table-wrap { overflow-x: auto; margin: var(--space-6) 0; }
+    .blog-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: var(--text-sm);
+    }
+    .blog-table th {
+      text-align: left;
+      font-weight: 600;
+      color: var(--color-text);
+      background: var(--color-surface-offset);
+      padding: var(--space-3) var(--space-4);
+      border-bottom: 2px solid var(--color-border);
+    }
+    .blog-table td {
+      padding: var(--space-3) var(--space-4);
+      border-bottom: 1px solid var(--color-divider);
+      color: var(--color-text-secondary);
+      vertical-align: top;
+    }
+    .blog-table tr:last-child td { border-bottom: none; }
+
+    /* Code */
+    .blog-code {
+      background: var(--color-surface-offset);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: var(--space-5);
+      overflow-x: auto;
+      margin: var(--space-5) 0;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .blog-inline-code {
+      background: var(--color-surface-offset);
+      border: 1px solid var(--color-divider);
+      border-radius: var(--radius-sm);
+      padding: 1px 6px;
+      font-size: 0.9em;
+      color: var(--color-text);
+    }
+
+    /* TOC */
+    .blog-toc {
+      position: sticky;
+      top: calc(var(--space-16) + var(--space-8));
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-5);
+    }
+    .blog-toc__title {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      margin-bottom: var(--space-4);
+    }
+    .blog-toc__title::before {
+      content: '';
+      width: 16px;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.7;
+    }
+    .toc__list { list-style: none; padding: 0; }
+    .toc__item { margin-bottom: var(--space-1); }
+    .toc__item--h3 { padding-left: var(--space-3); }
+    .toc__link {
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      text-decoration: none;
+      line-height: 1.5;
+      display: block;
+      padding: 2px 0;
+      transition: color var(--transition-interactive);
+    }
+    .toc__link:hover { color: var(--color-text); }
+    .toc__link.is-active { color: var(--color-accent); font-weight: 600; }
+
+    /* CTA Block */
+    .blog-cta {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-xl);
+      padding: var(--space-8);
+      margin-top: var(--space-12);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-6);
+      flex-wrap: wrap;
+    }
+    .blog-cta__text h3 {
+      font-family: var(--font-display);
+      font-size: var(--text-lg);
+      font-weight: 700;
+      color: var(--color-text);
+      letter-spacing: 0;
+      margin-bottom: var(--space-2);
+    }
+    .blog-cta__text p {
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      margin: 0;
+    }
+    .blog-cta__badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      margin-bottom: var(--space-3);
+    }
+  </style>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GYTGRMGCSH"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GYTGRMGCSH');
+    </script>
+  <script src="/track.js" defer></script>
+</head>
+<body>
+<div class="article-progress" aria-hidden="true"></div>
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="/" class="nav__logo">MosStack</a>
+      <ul class="nav__links">
+        <li><a href="/portfolio">精選案例</a></li>
+        <li><a href="/services">服務項目</a></li>
+        <li><a href="/blog" class="nav__link--active">Blog</a></li>
+        <li><a href="/#studio">關於工作室</a></li>
+        <li><a href="/contact">聯絡我們</a></li>
+      </ul>
+      <div class="nav__right">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="切換深色模式">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="/contact" class="btn btn--primary nav__cta">免費諮詢</a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="開啟選單" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <ul>
+      <li><a href="/portfolio">精選案例</a></li>
+      <li><a href="/services">服務項目</a></li>
+      <li><a href="/trust">技術與資安</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/#studio">關於工作室</a></li>
+      <li><a href="/contact">聯絡我們</a></li>
+      <li><a href="/contact" class="btn btn--primary" style="display:inline-flex;margin-top:var(--space-2)">免費諮詢</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <div class="container">
+      <nav class="blog-breadcrumb" aria-label="麵包屑">
+        <a href="/">首頁</a>
+        <span class="blog-breadcrumb__sep">›</span>
+        <a href="/blog">Blog</a>
+        <span class="blog-breadcrumb__sep">›</span>
+        <span>官網有流量卻沒人詢問？2026 中小企業七步診斷</span>
+      </nav>
+    </div>
+
+    <article class="blog-article">
+      <div class="container">
+        <header class="blog-article__header">
+          <span class="blog-article__tag">技術</span>
+          <h1 class="blog-article__title">官網有流量卻沒人詢問？2026 中小企業七步診斷</h1>
+          <div class="blog-article__meta">
+            <span>MosStack Studio</span>
+            <span class="blog-article__meta-dot"></span>
+            <span>2026-12-21</span>
+            <span class="blog-article__meta-dot"></span>
+            <span>8 min read</span>
+          </div>
+        </header>
+
+        <div class="blog-article__layout">
+          <div class="blog-body">
+            
+<h2 id="官網有流量卻沒人詢問-2026-中小企業七步診斷">官網有流量卻沒人詢問？2026 中小企業七步診斷</h2>
+
+<p>網站上線了，Google 也收錄了，每個月有人進來看，但詢問電話沒響、LINE 沒跳、表單信箱是空的。很多老闆在這個時候的第一反應是：網站是不是做得不好，要不要重做。</p>
+
+<p>先別急。我們看過太多「沒人詢問」的網站，真正的原因很少是整個網站都壞掉，多半是某一個環節斷了。找到斷在哪裡，通常比重做便宜得多。這篇是我們自己用來診斷的順序，由最便宜、最容易做的開始。</p>
+
+<hr>
+
+<h2 id="第零步-先確認不是追蹤壞了">第零步：先確認不是追蹤壞了</h2>
+
+<p>在判斷「沒人詢問」之前，先確認你有沒有真的收到所有詢問。請用另一支手機，把網站上每一個聯絡入口都自己測一次：</p>
+
+<ul>
+<li>電話按鈕能不能直接撥出？</li>
+<li>LINE 連結點下去有沒有開對帳號？</li>
+<li>表單送出後，有沒有收到通知信？信有沒有進垃圾郵件？</li>
+<li>表單送出後，畫面有沒有出現「已收到」的確認訊息？</li>
+</ul>
+
+<p>也有可能詢問其實有進來，只是被漏掉了。表單通知壞掉、信箱滿了、LINE 訊息沒人看，都是常見的情況。如果你有裝 GA4，建議把「點擊 LINE」「點擊電話」「送出表單」設成事件，才知道詢問是從哪個入口、哪一頁來的。</p>
+
+<hr>
+
+<h2 id="七步診斷-由易到難">七步診斷，由易到難</h2>
+
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>症狀</th><th>先查什麼</th><th>常見的修法</th></tr></thead><tbody><tr><td>流量不少，沒人點聯絡</td><td>進站的是不是潛在客人</td><td>補服務頁、費用頁等貼近詢價的內容</td></tr><tr><td>首頁看完不知道你在做什麼</td><td>首屏有沒有講清楚</td><td>改一句話講完「服務誰、解決什麼」</td></tr><tr><td>想聯絡但找不到入口</td><td>電話、LINE 在哪裡</td><td>每頁都放一個主要按鈕</td></tr><tr><td>點進表單就離開</td><td>欄位數量與必填項</td><td>砍到只剩必要資訊</td></tr><tr><td>看了案例還是不敢問</td><td>信任與價格方向</td><td>補案例、公司資訊與起價</td></tr><tr><td>手機上很難操作</td><td>手機版實測</td><td>按鈕、字級、速度逐項修</td></tr><tr><td>有詢問但沒回頭</td><td>回覆速度</td><td>自己測一次，抓回覆時間</td></tr></tbody></table></div>
+<p>下面逐步說明。</p>
+
+<h3 id="第一步-進站的人-是不是會詢價的人">第一步：進站的人，是不是會詢價的人</h3>
+
+<p>這是最容易被忽略的一步。<a href="https://likewant.net/blog/seo-traffic-but-no-leads" target="_blank" rel="noopener noreferrer">來客旺的整理</a>提到，如果搜尋流量有八成以上來自資訊型的搜尋字，沒有詢問其實是正常的，問題出在選題，不在頁面。</p>
+
+<p>簡單分辨：搜「網站設計怎麼做」的人，多半在學習；搜「台中網站設計報價」「預約系統費用」的人，才是在找廠商。你可以到 Search Console 看實際進站的搜尋字，把它們分成資訊型、比較型、詢價型三類。如果幾乎都是資訊型，下一步不是改網站，而是補上更貼近詢價的內容，例如費用頁、服務頁、地區加服務的頁面。</p>
+
+<h3 id="第二步-首屏有沒有講清楚">第二步：首屏有沒有講清楚</h3>
+
+<p>訪客打開首頁，三秒內要知道：這家做什麼、做給誰、跟我有什麼關係。很多官網首屏放的是品牌口號或一張漂亮的圖，卻沒有一句清楚的話。</p>
+
+<p>可以用這個方式測試：請一個不認識你的朋友看首頁十秒，然後問他「這家店在做什麼」。答不出來，就是首屏要改。</p>
+
+<h3 id="第三步-聯絡入口放對位置">第三步：聯絡入口放對位置</h3>
+
+<p>聯絡方式不要只藏在「聯絡我們」分頁。比較有效的做法是每個服務頁、每個案例頁的結尾都有清楚的下一步，而且每頁只放一個主要按鈕，不要同時給五個選擇。按鈕文字也要說清楚按下去會發生什麼，例如「預約免費 30 分鐘需求諮詢」，比「了解更多」具體得多。</p>
+
+<p>手機上電話要能一點就撥，LINE 要能一點就開。</p>
+
+<h3 id="第四步-表單先砍欄位">第四步：表單先砍欄位</h3>
+
+<p>表單太長，是很多網站詢問少的原因。初次詢問不需要收完整規格，只要拿到能開始對話的資訊就夠了：怎麼稱呼你、怎麼聯絡你、想做什麼。其他的可以在第一次溝通時再問。</p>
+
+<h3 id="第五步-信任感夠不夠">第五步：信任感夠不夠</h3>
+
+<p>訪客在決定要不要聯絡前，通常會找三樣東西：你做過什麼、你是誰、大概多少錢。</p>
+
+<ul>
+<li><strong>案例：</strong> 有真實案例、放實際畫面，比形容詞有說服力。</li>
+<li><strong>公司資訊：</strong> 統編、聯絡方式、服務地區清楚，比只有一個表單讓人放心。</li>
+<li><strong>價格方向：</strong> 不一定要列完整報價，但「NT$35,000 起」這種起價，比完全不講更容易讓人願意問。</li>
+</ul>
+
+<h3 id="第六步-手機版實測">第六步：手機版實測</h3>
+
+<p>多數客人用手機看你的網站。請用手機真的操作一遍：載入速度、按鈕有沒有被擋住、字夠不夠大、表單能不能順利填寫。截圖在電腦上看起來沒問題，不代表手機上好用。</p>
+
+<h3 id="第七步-回覆速度">第七步：回覆速度</h3>
+
+<p>最後一個環節在網站外面。詢問進來了，多久有人回？下班時間填表單，隔天中午才回，客人早就問了別家。你可以自己用另一支手機在下班時間傳一則 LINE，看實際多久有人回。</p>
+
+<hr>
+
+<h2 id="我們自己的官網也走過這一遍">我們自己的官網也走過這一遍</h2>
+
+<p>我們十月檢查自己官網的數據時，發現幾件事：直接進站的流量，很多其實是機器人和自動巡檢，停留幾乎是零秒；真正的訪客數量不多；聯絡頁一個月只有兩個人進去。診斷下來，問題不是網站壞了，而是首頁沒有放上真實案例，聯絡入口也不夠明顯。之後我們把首屏換成已上線的案例，補強了案例頁的開頭說明，也加上事件追蹤，才能看出詢問從哪一個入口進來。</p>
+
+<p>這也是為什麼我們建議先診斷、再動手。你的情況不一定和我們一樣，但診斷的順序是通用的。</p>
+
+<hr>
+
+<h2 id="案例-作品集網站的詢問入口怎麼設計">案例：作品集網站的詢問入口怎麼設計</h2>
+
+<p>我們幫室內設計工作室 <a href="/heygo-case.html" target="_blank" rel="noopener noreferrer">黑犬設計 HEYGO</a> 做官網時，詢問入口是這樣安排的：訪客先逛作品，看完能找到清楚的諮詢入口，表單把空間類型、地區、預算範圍與需求描述整理好，讓第一次聯繫成為有脈絡的討論起點，不是一句「請問多少錢」。這個設計是依他們的接案流程做的，不代表每個行業都適用同一份表單。</p>
+
+<p>如果你的店也是品牌型官網，可以參考<a href="/brand-case.html" target="_blank" rel="noopener noreferrer">品牌官網案例頁</a>與<a href="/blog/brand-website-cost-taiwan-2026" target="_blank" rel="noopener noreferrer">品牌官網費用行情</a>。</p>
+
+<hr>
+
+<h2 id="30-天改善順序">30 天改善順序</h2>
+
+<ol>
+<li><strong>第 1 週：</strong> 測試所有聯絡入口、確認通知有收到、設定 GA4 事件。</li>
+<li><strong>第 2 週：</strong> 看 Search Console 的搜尋字，分類資訊型與詢價型，列出缺少的內容。</li>
+<li><strong>第 3 週：</strong> 改首屏一句話、每頁補一個主要按鈕、表單砍欄位。</li>
+<li><strong>第 4 週：</strong> 補案例、公司資訊、起價，手機版逐頁實測，記錄修改日期，下個月再比較。</li>
+</ol>
+
+<p>一次只改一個最大的漏洞，才看得出哪一項有用。</p>
+
+<hr>
+
+<h2 id="什麼時候才真的需要改版">什麼時候才真的需要改版？</h2>
+
+<p>小修就能解決的，不要重做。以下情況才建議重做官網：</p>
+
+<ul>
+<li>網站架構老舊，手機版根本無法正常操作，小修成本比重做還高。</li>
+<li>網站綁在廠商手上，網域與主機不在你名下，內容改不動。</li>
+<li>品牌方向已經改變，現有網站講的和現在做的不是同一件事。</li>
+</ul>
+
+<p>改版前建議先看<a href="/blog/website-redesign-seo-guide" target="_blank" rel="noopener noreferrer">網站改版 SEO 指南</a>，避免改版後排名掉光。我們的品牌與餐廳官網是 NT$35,000 起，固定報價、原始碼交付、第一年免費保固，年度維護約為建置費的 10%，服務內容整理在<a href="/services.html" target="_blank" rel="noopener noreferrer">服務項目</a>。</p>
+
+<hr>
+
+<h2 id="結論">結論</h2>
+
+<p>官網沒人詢問，多數時候是某一個環節斷了，不是整個網站都要重做。先確認追蹤沒壞，再依序檢查流量、首屏、入口、表單、信任、手機和回覆速度，每次只修一個。</p>
+
+<p>如果你想請人幫忙看看你的官網卡在哪一段，把網址傳給我們，我們可以免費做初步診斷。就算結論是「小修就夠了」，我們也會直接告訴你。</p>
+
+<p>台中在地工作室，官網建置、預約系統與 LINE 自動化，目前接受新專案洽詢。</p>
+
+<hr>
+
+<h2 id="資料來源">資料來源</h2>
+
+<ul>
+<li><a href="https://likewant.net/blog/seo-traffic-but-no-leads" target="_blank" rel="noopener noreferrer">來客旺：SEO 有流量但沒詢問怎麼辦？照 5 步驟找出問題</a></li>
+<li><a href="https://www.da-vinci.com.tw/tw/blog/seo-website-audit" target="_blank" rel="noopener noreferrer">達文西：SEO 網站健檢要檢查什麼？</a></li>
+<li><a href="https://mo-studio.org/blog/website-traffic-no-inquiries-diagnosis" target="_blank" rel="noopener noreferrer">Mo Studio：網站有流量卻沒有詢問？診斷順序</a></li>
+<li><a href="https://mxpx.tw/traffic-no-inquiries/" target="_blank" rel="noopener noreferrer">元氣電商：網站有流量卻沒有詢問？7 個轉換問題檢查清單</a></li>
+</ul>
+
+<hr>
+
+<p><em>© MosStack Studio — 台中全端網頁開發工作室 | <a href="https://mosstack.studio" target="_blank" rel="noopener noreferrer">mosstack.studio</a></em></p>
+
+
+            <!-- CTA -->
+            <div class="blog-cta">
+              <div class="blog-cta__text">
+                <span class="blog-cta__badge">目前接受新專案</span>
+                <h3>需要類似的系統或網站？</h3>
+                <p>告訴我們你在建什麼，我們提供免費 30 分鐘需求諮詢，沒有模糊報價。</p>
+              </div>
+              <a href="/contact" class="btn btn--primary">免費 30 分鐘諮詢 →</a>
+            </div>
+          </div>
+
+          <aside>
+            <nav class="blog-toc" aria-label="文章目錄"><p class="blog-toc__title">目錄</p><ul class="toc__list"><li class="toc__item toc__item--h2"><a class="toc__link" href="#官網有流量卻沒人詢問-2026-中小企業七步診斷">官網有流量卻沒人詢問？2026 中小企業七步診斷</a></li>
+<li class="toc__item toc__item--h2"><a class="toc__link" href="#第零步-先確認不是追蹤壞了">第零步：先確認不是追蹤壞了</a></li>
+<li class="toc__item toc__item--h2"><a class="toc__link" href="#七步診斷-由易到難">七步診斷，由易到難</a></li>
+<li class="toc__item toc__item--h3"><a class="toc__link" href="#第一步-進站的人-是不是會詢價的人">第一步：進站的人，是不是會詢價的人</a></li>
+<li class="toc__item toc__item--h3"><a class="toc__link" href="#第二步-首屏有沒有講清楚">第二步：首屏有沒有講清楚</a></li>
+<li class="toc__item toc__item--h3"><a class="toc__link" href="#第三步-聯絡入口放對位置">第三步：聯絡入口放對位置</a></li>
+<li class="toc__item toc__item--h3"><a class="toc__link" href="#第四步-表單先砍欄位">第四步：表單先砍欄位</a></li>
+<li class="toc__item toc__item--h3"><a class="toc__link" href="#第五步-信任感夠不夠">第五步：信任感夠不夠</a></li>
+<li class="toc__item toc__item--h3"><a class="toc__link" href="#第六步-手機版實測">第六步：手機版實測</a></li>
+<li class="toc__item toc__item--h3"><a class="toc__link" href="#第七步-回覆速度">第七步：回覆速度</a></li>
+<li class="toc__item toc__item--h2"><a class="toc__link" href="#我們自己的官網也走過這一遍">我們自己的官網也走過這一遍</a></li>
+<li class="toc__item toc__item--h2"><a class="toc__link" href="#案例-作品集網站的詢問入口怎麼設計">案例：作品集網站的詢問入口怎麼設計</a></li>
+<li class="toc__item toc__item--h2"><a class="toc__link" href="#30-天改善順序">30 天改善順序</a></li>
+<li class="toc__item toc__item--h2"><a class="toc__link" href="#什麼時候才真的需要改版">什麼時候才真的需要改版？</a></li>
+<li class="toc__item toc__item--h2"><a class="toc__link" href="#結論">結論</a></li>
+<li class="toc__item toc__item--h2"><a class="toc__link" href="#資料來源">資料來源</a></li></ul></nav>
+          </aside>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__brand-name">MosStack Studio</p>
+        <p class="footer__tagline">位於台中的全端接案工作室，專注於電商、品牌官網、預約系統與 B2B 後台開發。</p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-title">瀏覽</p>
+        <nav class="footer__list">
+          <a href="/portfolio">精選案例</a>
+          <a href="/services">服務項目</a>
+          <a href="/blog">Blog</a>
+          <a href="/contact">聯絡我們</a>
+        </nav>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-title">聯絡</p>
+        <nav class="footer__list">
+          <a href="mailto:mosstackstudio@gmail.com">mosstackstudio@gmail.com</a>
+          <a href="tel:+886980054850">0980-054-850</a>
+          <a href="https://lin.ee/5LmZxWcP" target="_blank" rel="noopener noreferrer">LINE</a>
+          <a href="https://wa.me/886980054850" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://www.instagram.com/mosstack.studio/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__bottom-inner">
+        <p>© 2026 MosStack Studio. 版權所有。</p>
+        <div class="footer__legal">
+          <span>位於台中，服務來自各地的客戶。</span>
+          <span class="footer__taxid">摩斯棧工作室（MosStack Studio）｜統一編號 60983424</span>
+          <a href="/privacy">隱私權政策</a>
+          <a href="/terms">服務條款</a>
+          <a href="/refund">退款政策</a>
+          <span class="footer__support">客服信箱 mosstackstudio@gmail.com｜客服電話 0980-054-850（週一至週五 10:00–18:00）</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="float-contact" aria-label="快速聯絡">
+    <a href="https://lin.ee/5LmZxWcP" target="_blank" rel="noopener noreferrer" class="float-btn float-btn--line" aria-label="LINE">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+    </a>
+    <a href="https://wa.me/886980054850?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%B6%B2%E7%AB%99%E9%96%8B%E7%99%BC%E5%B0%88%E6%A1%88" target="_blank" rel="noopener noreferrer" class="float-btn float-btn--whatsapp" aria-label="WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <script>
+    // Theme toggle
+    (function(){
+      const btn = document.querySelector('[data-theme-toggle]');
+      if (!btn) return;
+      btn.addEventListener('click', function(){
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+      });
+    })();
+
+    // Hamburger
+    (function(){
+      const btn = document.getElementById('hamburger');
+      const nav = document.getElementById('mobileNav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function(){
+        const open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!open));
+        nav.setAttribute('aria-hidden', String(open));
+        nav.classList.toggle('is-open', !open);
+      });
+    })();
+
+    // Active TOC link on scroll
+    (function(){
+      const links = document.querySelectorAll('.toc__link');
+      if (!links.length) return;
+      const headings = Array.from(document.querySelectorAll('.blog-body h2, .blog-body h3'));
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            links.forEach(l => l.classList.remove('is-active'));
+            const active = document.querySelector('.toc__link[href="#' + e.target.id + '"]');
+            if (active) active.classList.add('is-active');
+          }
+        });
+      }, { rootMargin: '-20% 0px -70% 0px' });
+      headings.forEach(h => observer.observe(h));
+    })();
+  </script>
+</body>
+</html>
